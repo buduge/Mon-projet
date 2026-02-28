@@ -6,8 +6,11 @@ creér un sous dossier  portant le nom du projet
 y déposer les fichiers
 
 git init crée un dépôt( les fichiers ont trois états modified, staged, commit)
-git statuts
+git status
 git add nom du fichier ou git add .
 git commit -m "message"
 
 git log
+
+
+je suis desolé vraiment
