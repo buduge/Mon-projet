@@ -1,0 +1,13 @@
+https://www.youtube.com/watch?v=XGUpiYhKU_E&t=78s
+git config  --global user.name "Nom"
+git config  --global user.email "mail"
+
+creér un sous dossier  portant le nom du projet
+y déposer les fichiers
+
+git init crée un dépôt( les fichiers ont trois états modified, staged, commit)
+git statuts
+git add nom du fichier ou git add .
+git commit -m "message"
+
+git log
